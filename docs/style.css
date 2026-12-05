@@ -97,6 +97,10 @@ h3 { font-size: 18px; letter-spacing: -.02em; }
 .swatch span { width: 82px; height: 82px; border-radius: 50%; box-shadow: 0 8px 18px #496b6429, inset 0 0 0 1px #36525b30; }
 .swatch-white span { background: repeating-linear-gradient(0deg, #f8f8f1 0 3px, #eceee8 4px); }
 .swatch-blue span { background: repeating-linear-gradient(0deg, #173e65 0 3px, #214b6d 4px); }
+.swatch-translucent-green span { background: repeating-linear-gradient(0deg, #48a982bb 0 3px, #72c6a4bb 4px), linear-gradient(135deg, #d9eee1, #71aa91); }
+.swatch-red span { background: repeating-linear-gradient(0deg, #c83936 0 3px, #e34d47 4px); }
+.swatch-silver span { background: repeating-linear-gradient(0deg, #aeb8bf 0 3px, #dce1e4 4px); }
+.swatch-gold span { background: repeating-linear-gradient(0deg, #bd8a2e 0 3px, #e0b84c 4px); }
 .material-caution { display: flex; gap: 12px; margin-top: 50px; padding-top: 22px; border-top: 1px solid #b6c8e3; color: #405777; font-size: 12px; line-height: 1.7; }
 .material-caution p { max-width: 850px; margin: 0; }
 .material-caution span { font-size: 17px; }
