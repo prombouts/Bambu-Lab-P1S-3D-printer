@@ -6,9 +6,8 @@
   <meta name="description" content="Laat jouw ontwerp 3D-printen bij De Printsmid in PETG of PLA. Andere materialen zijn op aanvraag mogelijk.">
   <meta name="theme-color" content="#0e1f3d">
   <title>Een idee in je handen — De Printsmid</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <script>document.documentElement.classList.add('js');</script>
   <script src="script.js" defer></script>
@@ -25,7 +24,7 @@
 
   <header class="site-header" data-header>
     <div class="container header-inner">
-      <a class="brand" href="#boven" aria-label="De Printsmid, naar boven">
+      <a class="brand" href="#boven">
         <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
         <span class="brand-name">De Printsmid<small>Van bestand naar voorwerp</small></span>
       </a>
@@ -100,11 +99,13 @@
             </g>
 
             <g class="printhead" aria-hidden="true">
+              <g class="printhead-park">
               <g class="printhead-move">
                 <rect x="238" y="20" width="76" height="58" rx="6" fill="#eef2f7"/>
                 <rect x="238" y="20" width="76" height="14" rx="6" fill="#c9d4e5"/>
                 <path d="M266 78h20l-6 16h-8Z" fill="#9aa9c2"/>
                 <path d="M274 94h4l-2 6Z" fill="#e0483e"/>
+              </g>
               </g>
             </g>
 
@@ -331,6 +332,25 @@
           <p class="privacy-notice"><strong>Goed om te weten:</strong> voor het uploaden van een bestand moet je inloggen met een Google-account.</p>
           <a class="button button-signal button-block" href="https://forms.gle/XB2WodLHXNSU9XbE9">Open het aanvraagformulier</a>
           <p class="request-foot">Houd je 3D-bestand en de gewenste afmetingen bij de hand.</p>
+
+          <div class="mail-option" data-mail data-u="3e69" data-d="3634743e3337292e3433282a3f3e" data-k="5a">
+            <p class="mail-lead"><strong>Liever mailen?</strong> Stuur je bestand en je vragen per e-mail.</p>
+            <button class="button button-ghost button-block" type="button" aria-expanded="false" aria-controls="mail-reveal" data-mail-toggle hidden>Toon het e-mailadres</button>
+            <div class="mail-reveal" id="mail-reveal" hidden data-mail-reveal>
+              <div class="mail-plate" data-mail-plate>
+                <div class="mail-grid" aria-hidden="true"></div>
+                <div class="mail-print">
+                  <span class="mail-nozzle" aria-hidden="true"><span></span></span>
+                  <p class="mail-address" data-mail-address aria-live="polite"></p>
+                </div>
+              </div>
+              <div class="mail-actions">
+                <a class="mail-action" href="#aanvragen" data-mail-link>Mail openen</a>
+                <button class="mail-action" type="button" data-mail-copy>Kopieer adres</button>
+              </div>
+            </div>
+            <noscript><p class="mail-noscript">Zet JavaScript aan om het e-mailadres te zien, of gebruik het aanvraagformulier.</p></noscript>
+          </div>
         </div>
       </div>
     </section>
