@@ -4,180 +4,332 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Laat jouw ontwerp 3D-printen bij De Printsmid in PETG of PLA. Andere materialen zijn op aanvraag mogelijk.">
-  <meta name="theme-color" content="#f5f7f4">
+  <meta name="theme-color" content="#0e1f3d">
   <title>Een idee in je handen — De Printsmid</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap">
   <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="script.js" defer></script>
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zpbt7bnsky");
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#inhoud">Direct naar de inhoud</a>
-  <header class="site-header">
+
+  <header class="site-header" data-header>
     <div class="container header-inner">
       <a class="brand" href="#boven" aria-label="De Printsmid, naar boven">
         <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
-        <span>De Printsmid<small>Van bestand naar voorwerp</small></span>
+        <span class="brand-name">De Printsmid<small>Van bestand naar voorwerp</small></span>
       </a>
-      <nav aria-label="Hoofdnavigatie">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="hoofdmenu" data-menu-toggle>
+        <span class="menu-toggle-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="menu-toggle-label">Menu</span>
+      </button>
+      <nav id="hoofdmenu" class="main-nav" aria-label="Hoofdnavigatie" data-menu>
         <a href="#boven">Home</a>
         <a href="#mogelijkheden">Mogelijkheden</a>
         <a href="#materiaal">Materiaal</a>
-        <a href="#aanleveren">Aanleveren</a>
-        <a class="nav-cta" href="#aanvragen">Print aanvragen <span aria-hidden="true">↗</span></a>
+        <a href="#aanleveren">Zo werkt het</a>
+        <a class="nav-cta" href="#aanvragen">Print aanvragen</a>
       </nav>
     </div>
   </header>
 
   <main id="inhoud">
     <section class="hero" id="boven">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="status-dot"></span> Voor jouw idee, op aanvraag</p>
-          <h1>Een idee<br>in je handen.</h1>
+      <div class="hero-backdrop" aria-hidden="true" data-speed="0.25">
+        <div class="hero-grid-floor"></div>
+      </div>
+
+      <div class="container hero-layout">
+        <div class="hero-copy" data-speed="0.12">
+          <p class="hero-tag"><span class="status-dot" aria-hidden="true"></span>Voor jouw idee, op aanvraag</p>
+          <h1 class="layered-type">Een idee in je handen.</h1>
           <p class="hero-intro">Dat ene onderdeel, een handig hulpje of een eigen ontwerp. Laat het eenmalig 3D-printen, gewoon op maat van jouw idee.</p>
           <div class="hero-actions">
-            <a class="button button-dark" href="#aanvragen">Bespreek je print <span aria-hidden="true">↗</span></a>
-            <a class="text-link" href="#mogelijkheden">Ontdek de mogelijkheden <span aria-hidden="true">↓</span></a>
+            <a class="button button-signal" href="#aanvragen">Bespreek je print</a>
+            <a class="text-link" href="#mogelijkheden">Ontdek de mogelijkheden</a>
           </div>
-          <div class="hero-note"><span class="note-icon" aria-hidden="true">✳</span><p><strong>Geen grote oplage nodig.</strong><br>Ook voor één enkel exemplaar.</p></div>
+          <p class="hero-note"><strong>Geen grote oplage nodig.</strong> Ook voor één enkel exemplaar.</p>
         </div>
 
-        <div class="hero-art">
-          <div class="art-top"><span>Van digitaal naar tastbaar</span><span>3D / PETG &amp; PLA</span></div>
-          <svg viewBox="0 0 560 500" role="img" aria-label="Illustratie van een blauw 3D-geprint bakje en een witte ring op een printplaat">
+        <div class="hero-stage">
+          <svg class="hero-art" viewBox="0 0 560 520" role="img" aria-label="Illustratie: een blauw bakje wordt laag voor laag geprint op een printplaat, met een witte ring ernaast">
             <defs>
-              <pattern id="layers" width="8" height="7" patternUnits="userSpaceOnUse"><path d="M0 3H8" stroke="#9ebdf4" stroke-width="1" opacity=".4"/></pattern>
-              <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#668bc9" stroke-width=".8" opacity=".38"/></pattern>
-              <linearGradient id="tray-side" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#285dd0"/><stop offset="1" stop-color="#163c96"/></linearGradient>
-              <linearGradient id="tray-front" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#437ceb"/><stop offset="1" stop-color="#2454bf"/></linearGradient>
+              <pattern id="layers" width="8" height="6" patternUnits="userSpaceOnUse"><path d="M0 3H8" stroke="#bcd3ff" stroke-width="1" opacity=".35"/></pattern>
+              <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#8fb0e6" stroke-width=".8" opacity=".5"/></pattern>
+              <linearGradient id="tray-side" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#2b62d6"/><stop offset="1" stop-color="#163c96"/></linearGradient>
+              <linearGradient id="tray-front" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#4a83f0"/><stop offset="1" stop-color="#2454bf"/></linearGradient>
+              <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop stop-color="#43b08a" stop-opacity=".45"/><stop offset="1" stop-color="#43b08a" stop-opacity="0"/></radialGradient>
             </defs>
-            <circle cx="281" cy="233" r="190" fill="none" stroke="#7194d1" stroke-width="1" stroke-dasharray="3 8"/>
-            <circle cx="281" cy="233" r="146" fill="none" stroke="#90abe0" stroke-width="1"/>
-            <path d="M48 335 273 225 518 341 289 455Z" fill="#c6d9f9" stroke="#668ac7" stroke-width="1.5"/>
-            <path d="M48 335 273 225 518 341 289 455Z" fill="url(#grid)"/>
-            <path d="M48 335v12l241 121v-13Z" fill="#9ebbed"/>
-            <path d="M289 455v13l229-114v-13Z" fill="#779de0"/>
-            <ellipse cx="276" cy="350" rx="166" ry="40" fill="#315dac" opacity=".16"/>
-            <path d="M115 189 308 99 448 165 255 259Z" fill="#8fb5ff" stroke="#e2edff" stroke-width="2"/>
-            <path d="M115 189 255 259 255 354 115 282Z" fill="url(#tray-front)"/>
-            <path d="M255 259 448 165 448 259 255 354Z" fill="url(#tray-side)"/>
-            <path d="M115 189 255 259 255 354 115 282Z" fill="url(#layers)"/>
-            <path d="M255 259 448 165 448 259 255 354Z" fill="url(#layers)"/>
-            <path d="M155 190 307 120 409 167 256 241Z" fill="#16418f"/>
-            <path d="M155 190 256 241 256 252 155 201Z" fill="#102f71"/>
-            <path d="M256 241 409 167 409 178 256 252Z" fill="#254f9f"/>
-            <path d="M115 189 255 259 448 165" fill="none" stroke="#d6e5ff" stroke-width="2"/>
-            <ellipse cx="403" cy="318" rx="62" ry="30" fill="#173f90" opacity=".14"/>
-            <path d="M353 298v23c0 15 23 27 51 27s51-12 51-27v-23" fill="#dce8f8"/>
-            <ellipse cx="404" cy="298" rx="51" ry="27" fill="#fbfcfa"/>
-            <ellipse cx="404" cy="298" rx="24" ry="12" fill="#a5bfe8"/>
-            <path d="M353 307c0 15 23 27 51 27s51-12 51-27M353 314c0 15 23 27 51 27s51-12 51-27" fill="none" stroke="#bfcee2" opacity=".65"/>
-            <path d="M82 100h50M82 100v50M82 100l-9-9M82 100l9-9" fill="none" stroke="#466aa6" stroke-width="1.5"/>
-            <circle cx="476" cy="91" r="25" fill="#f2694e"/><path d="M466 91h20M476 81v20" stroke="#fff" stroke-width="2"/>
+
+            <g data-speed="0.18">
+              <circle cx="281" cy="250" r="230" fill="url(#glow)"/>
+              <circle cx="281" cy="250" r="196" fill="none" stroke="#5b7fbf" stroke-width="1" stroke-dasharray="3 9"/>
+              <circle cx="281" cy="250" r="150" fill="none" stroke="#3d5f9c" stroke-width="1"/>
+            </g>
+
+            <g data-speed="0.06">
+              <path d="M48 352 273 242 518 358 289 472Z" fill="#c6d9f9"/>
+              <path d="M48 352 273 242 518 358 289 472Z" fill="url(#grid)"/>
+              <path d="M48 352v12l241 121v-13Z" fill="#9ebbed"/>
+              <path d="M289 472v13l229-114v-13Z" fill="#779de0"/>
+              <ellipse cx="276" cy="367" rx="166" ry="40" fill="#0e1f3d" opacity=".18"/>
+            </g>
+
+            <g data-speed="0.06">
+              <g class="tray-build">
+                <path d="M115 206 255 276 255 371 115 299Z" fill="url(#tray-front)"/>
+                <path d="M255 276 448 182 448 276 255 371Z" fill="url(#tray-side)"/>
+                <path d="M115 206 255 276 255 371 115 299Z" fill="url(#layers)"/>
+                <path d="M255 276 448 182 448 276 255 371Z" fill="url(#layers)"/>
+                <path d="M115 206 308 116 448 182 255 276Z" fill="#8fb5ff" stroke="#e2edff" stroke-width="2"/>
+                <path d="M155 207 307 137 409 184 256 258Z" fill="#16418f"/>
+                <path d="M155 207 256 258 256 269 155 218Z" fill="#102f71"/>
+                <path d="M256 258 409 184 409 195 256 269Z" fill="#254f9f"/>
+                <path d="M115 206 255 276 448 182" fill="none" stroke="#d6e5ff" stroke-width="2"/>
+              </g>
+            </g>
+
+            <g class="printhead" aria-hidden="true">
+              <g class="printhead-move">
+                <rect x="238" y="20" width="76" height="58" rx="6" fill="#eef2f7"/>
+                <rect x="238" y="20" width="76" height="14" rx="6" fill="#c9d4e5"/>
+                <path d="M266 78h20l-6 16h-8Z" fill="#9aa9c2"/>
+                <path d="M274 94h4l-2 6Z" fill="#e0483e"/>
+              </g>
+            </g>
+
+            <g data-speed="-0.12">
+              <ellipse cx="420" cy="335" rx="62" ry="30" fill="#0e1f3d" opacity=".18"/>
+              <path d="M370 315v23c0 15 23 27 51 27s51-12 51-27v-23" fill="#dce8f8"/>
+              <ellipse cx="421" cy="315" rx="51" ry="27" fill="#fbfcfa"/>
+              <ellipse cx="421" cy="315" rx="24" ry="12" fill="#a5bfe8"/>
+              <path d="M370 324c0 15 23 27 51 27s51-12 51-27M370 331c0 15 23 27 51 27s51-12 51-27" fill="none" stroke="#bfcee2" opacity=".7"/>
+            </g>
+
+            <g data-speed="-0.3">
+              <circle cx="486" cy="96" r="22" fill="#e0483e"/><path d="M476 96h20M486 86v20" stroke="#fff" stroke-width="2"/>
+            </g>
+            <g data-speed="-0.22">
+              <path d="M70 120h46M70 120v46M70 120l-9-9M70 120l9-9" fill="none" stroke="#8fb0e6" stroke-width="1.5"/>
+            </g>
+            <g data-speed="-0.4">
+              <rect x="80" y="420" width="26" height="26" rx="3" fill="#43b08a" opacity=".85" transform="rotate(18 93 433)"/>
+            </g>
           </svg>
-          <div class="art-bottom"><span>Jouw idee, laag voor laag.</span><span>Illustratie</span></div>
+          <p class="hero-caption">Jouw idee, laag voor laag.</p>
         </div>
       </div>
-      <div class="container hero-foot"><span>Gemaakt met aandacht voor jouw ontwerp</span><a href="#mogelijkheden">Lees verder <span aria-hidden="true">↓</span></a></div>
+
+      <a class="scroll-cue" href="#mogelijkheden"><span>Lees verder</span><span class="scroll-cue-line" aria-hidden="true"></span></a>
     </section>
+
+    <div class="layer-edge from-dark" aria-hidden="true"></div>
 
     <section class="section possibilities" id="mogelijkheden">
       <div class="container">
         <div class="section-heading">
-          <div><p class="section-kicker">De mogelijkheden</p><h2>Kleine ideeën.<br>Groot plezier.</h2></div>
+          <h2 class="display">Kleine ideeën. Groot plezier.</h2>
           <p>Van een praktische oplossing tot iets puur persoonlijks: met een goed 3D-bestand kan er veel. We bekijken samen of jouw ontwerp geschikt is om te printen.</p>
         </div>
+
         <div class="uses">
-          <article><span class="use-icon" aria-hidden="true">⌁</span><h3>Handig in huis</h3><p>Een houder, organizer of klein hulpstuk dat precies past bij wat je nodig hebt.</p></article>
-          <article><span class="use-icon" aria-hidden="true">◇</span><h3>Jouw eigen ontwerp</h3><p>Een prototype, decoratie of persoonlijk project, van digitaal bestand naar echt object.</p></article>
-          <article><span class="use-icon" aria-hidden="true">⊕</span><h3>Een los onderdeel</h3><p>Een passend onderdeel voor een hobbyproject. Geef belangrijke maten en het gebruik duidelijk aan.</p></article>
-        </div>
-        <div class="size-panel">
-          <div class="size-graphic" aria-hidden="true"><span>256</span><span>×</span><span>256</span><span>×</span><span>256</span><small>mm</small></div>
-          <div><h3>Hoe groot kan het worden?</h3><p>De Bambu Lab P1S heeft een maximaal bouwvolume van 256 × 256 × 256 mm. De daadwerkelijk bruikbare ruimte kan kleiner zijn door de vorm en printinstellingen. Groter ontwerp? Vraag gerust of het in delen kan.</p></div>
+          <article class="use" data-speed="0.04">
+            <svg class="use-art" viewBox="0 0 120 90" aria-hidden="true"><path d="M20 70V30h22v40M48 70V18h22v52M76 70V40h22v30" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M12 72h96" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+            <h3>Handig in huis</h3>
+            <p>Een houder, organizer of klein hulpstuk dat precies past bij wat je nodig hebt.</p>
+          </article>
+          <article class="use" data-speed="-0.04">
+            <svg class="use-art" viewBox="0 0 120 90" aria-hidden="true"><path d="M60 12 98 34v40L60 82 22 74V34Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M22 34l38 14 38-14M60 48v34" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>
+            <h3>Jouw eigen ontwerp</h3>
+            <p>Een prototype, decoratie of persoonlijk project, van digitaal bestand naar echt object.</p>
+          </article>
+          <article class="use" data-speed="0.08">
+            <svg class="use-art" viewBox="0 0 120 90" aria-hidden="true"><circle cx="60" cy="45" r="26" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="60" cy="45" r="9" fill="none" stroke="currentColor" stroke-width="3"/><path d="M60 8v11M60 71v11M23 45h11M86 45h11M34 19l8 8M78 63l8 8M86 19l-8 8M42 63l-8 8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+            <h3>Een los onderdeel</h3>
+            <p>Een passend onderdeel voor een hobbyproject. Geef belangrijke maten en het gebruik duidelijk aan.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="section materials" id="materiaal">
-      <div class="container material-grid">
-        <div class="material-intro"><p class="section-kicker">Materiaal &amp; kleur</p><h2>Gemaakt om<br>te gebruiken.</h2><p>Ik print met PETG en PLA. Andere materialen zijn op aanvraag mogelijk. De keuze hangt af van het beoogde gebruik; vorm, laagrichting en printinstellingen bepalen mee hoe sterk een print wordt.</p><p class="fine-print">Kleuren op je scherm zijn een benadering. Beschikbaarheid en geschiktheid bespreken we per aanvraag.</p></div>
-        <div class="material-options">
-          <div class="material-group">
-            <h3 class="material-group-title">PETG</h3>
-            <div class="material-list">
-              <article class="material-item">
-                <div class="swatch swatch-white" aria-hidden="true"><span></span></div>
-                <div><p class="material-code">Bambu Lab · 35100</p><h4>Wit</h4><p>PETG Matte</p><span class="material-detail">Een matte afwerking</span></div>
-              </article>
-              <article class="material-item">
-                <div class="swatch swatch-blue" aria-hidden="true"><span></span></div>
-                <div><p class="material-code">Bambu Lab · 30604</p><h4>Marineblauw</h4><p>PETG Basic</p><span class="material-detail">Een gladder ogende afwerking</span></div>
-              </article>
-              <article class="material-item">
-                <div class="swatch swatch-translucent-green" aria-hidden="true"><span></span></div>
-                <div><p class="material-code">eSUN</p><h4>Translucent Green</h4><p>PETG</p></div>
-              </article>
-              <article class="material-item">
-                <div class="swatch swatch-red" aria-hidden="true"><span></span></div>
-                <div><p class="material-code">eSUN</p><h4>Solid Red</h4><p>PETG</p></div>
-              </article>
-              <article class="material-item">
-                <div class="swatch swatch-silver" aria-hidden="true"><span></span></div>
-                <div><p class="material-code">eSUN</p><h4>Silver</h4><p>PETG Basic</p></div>
-              </article>
-              <article class="material-item">
-                <div class="swatch swatch-gold" aria-hidden="true"><span></span></div>
-                <div><p class="material-code">The K5</p><h4>Gold</h4><p>PETG</p></div>
-              </article>
-            </div>
-          </div>
-          <div class="material-group">
-            <h3 class="material-group-title">PLA</h3>
-            <div class="material-list">
-              <article class="material-item">
-                <div class="swatch swatch-jade-white" aria-hidden="true"><span></span></div>
-                <div><p class="material-code">Bambu Lab · 10100</p><h4>Jadewit</h4><p>PLA Basic</p></div>
-              </article>
-              <article class="material-item">
-                <div class="swatch swatch-red" aria-hidden="true"><span></span></div>
-                <div><p class="material-code">Bambu Lab · 10200</p><h4>Rood</h4><p>PLA Basic</p></div>
-              </article>
-              <article class="material-item">
-                <div class="swatch swatch-black" aria-hidden="true"><span></span></div>
-                <div><p class="material-code">Bambu Lab · 10101</p><h4>Zwart</h4><p>PLA Basic</p></div>
-              </article>
-              <article class="material-item">
-                <div class="swatch swatch-titan-gray" aria-hidden="true"><span></span></div>
-                <div><p class="material-code">Bambu Lab · 13108</p><h4>Titan Gray</h4><p>PLA Silk+</p></div>
-              </article>
-            </div>
-          </div>
+    <div class="layer-edge to-dark" aria-hidden="true"></div>
+
+    <section class="volume" aria-labelledby="volume-titel" data-progress>
+      <div class="container volume-inner">
+        <div class="volume-figure" aria-hidden="true">
+          <svg class="volume-cube" viewBox="0 0 300 300">
+            <g class="cube-back" fill="none" stroke="#3d5f9c" stroke-width="1.5" stroke-dasharray="4 6">
+              <path d="M150 40 260 95 V215 M150 40 40 95 V215 M150 150 V270"/>
+            </g>
+            <g class="cube-front" fill="none" stroke="#43b08a" stroke-width="3" stroke-linejoin="round" pathLength="1">
+              <path pathLength="1" d="M40 95 150 150 260 95 260 215 150 270 40 215Z"/>
+              <path pathLength="1" d="M150 150V270"/>
+              <path pathLength="1" d="M40 95 150 40 260 95"/>
+            </g>
+            <g class="cube-fill">
+              <path d="M40 215 150 270 260 215 260 200 150 255 40 200Z" fill="#43b08a" opacity=".35"/>
+              <path d="M40 200 150 255 260 200 260 185 150 240 40 185Z" fill="#43b08a" opacity=".22"/>
+              <path d="M40 185 150 240 260 185 260 170 150 225 40 170Z" fill="#43b08a" opacity=".12"/>
+            </g>
+          </svg>
+          <p class="volume-dims"><span>256</span><span class="times">×</span><span>256</span><span class="times">×</span><span>256</span><small>mm</small></p>
+        </div>
+        <div class="volume-copy">
+          <h2 id="volume-titel">Hoe groot kan het worden?</h2>
+          <p>De Bambu Lab P1S heeft een maximaal bouwvolume van 256 × 256 × 256 mm. De daadwerkelijk bruikbare ruimte kan kleiner zijn door de vorm en printinstellingen. Groter ontwerp? Vraag gerust of het in delen kan.</p>
         </div>
       </div>
-      <div class="container material-caution"><span aria-hidden="true">ⓘ</span><p>3D-prints hebben zichtbare laaglijnen en zijn niet automatisch voedselveilig, waterdicht of geschikt voor hoge temperaturen of veiligheidskritische toepassingen. Vertel waarvoor je het wilt gebruiken, dan kijken we mee.</p></div>
+    </section>
+
+    <div class="layer-edge from-dark" aria-hidden="true"></div>
+
+    <section class="section materials" id="materiaal">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="display">Gemaakt om te gebruiken.</h2>
+          <div>
+            <p>Ik print met PETG en PLA. Andere materialen zijn op aanvraag mogelijk. De keuze hangt af van het beoogde gebruik; vorm, laagrichting en printinstellingen bepalen mee hoe sterk een print wordt.</p>
+            <p class="fine-print">Kleuren op je scherm zijn een benadering. Beschikbaarheid en geschiktheid bespreken we per aanvraag.</p>
+          </div>
+        </div>
+
+        <div class="material-group">
+          <div class="material-group-head">
+            <h3>PETG</h3>
+            <p>Taai en iets flexibeler, geschikt voor praktische onderdelen.</p>
+          </div>
+          <div class="material-list">
+            <article class="material-item">
+              <div class="spool swatch-white" aria-hidden="true"></div>
+              <h4>Wit</h4>
+              <p>PETG Matte</p>
+              <p class="material-meta"><span>Bambu Lab</span> <span>35100</span></p>
+              <p class="material-detail">Een matte afwerking</p>
+            </article>
+            <article class="material-item">
+              <div class="spool swatch-blue" aria-hidden="true"></div>
+              <h4>Marineblauw</h4>
+              <p>PETG Basic</p>
+              <p class="material-meta"><span>Bambu Lab</span> <span>30604</span></p>
+              <p class="material-detail">Een gladder ogende afwerking</p>
+            </article>
+            <article class="material-item">
+              <div class="spool swatch-translucent-green" aria-hidden="true"></div>
+              <h4>Translucent Green</h4>
+              <p>PETG</p>
+              <p class="material-meta"><span>eSUN</span></p>
+            </article>
+            <article class="material-item">
+              <div class="spool swatch-red" aria-hidden="true"></div>
+              <h4>Solid Red</h4>
+              <p>PETG</p>
+              <p class="material-meta"><span>eSUN</span></p>
+            </article>
+            <article class="material-item">
+              <div class="spool swatch-silver" aria-hidden="true"></div>
+              <h4>Silver</h4>
+              <p>PETG Basic</p>
+              <p class="material-meta"><span>eSUN</span></p>
+            </article>
+            <article class="material-item">
+              <div class="spool swatch-gold" aria-hidden="true"></div>
+              <h4>Gold</h4>
+              <p>PETG</p>
+              <p class="material-meta"><span>The K5</span></p>
+            </article>
+          </div>
+        </div>
+
+        <div class="material-group">
+          <div class="material-group-head">
+            <h3>PLA</h3>
+            <p>Strak en makkelijk te printen, mooi voor decoratie en prototypes.</p>
+          </div>
+          <div class="material-list">
+            <article class="material-item">
+              <div class="spool swatch-jade-white" aria-hidden="true"></div>
+              <h4>Jadewit</h4>
+              <p>PLA Basic</p>
+              <p class="material-meta"><span>Bambu Lab</span> <span>10100</span></p>
+            </article>
+            <article class="material-item">
+              <div class="spool swatch-red" aria-hidden="true"></div>
+              <h4>Rood</h4>
+              <p>PLA Basic</p>
+              <p class="material-meta"><span>Bambu Lab</span> <span>10200</span></p>
+            </article>
+            <article class="material-item">
+              <div class="spool swatch-black" aria-hidden="true"></div>
+              <h4>Zwart</h4>
+              <p>PLA Basic</p>
+              <p class="material-meta"><span>Bambu Lab</span> <span>10101</span></p>
+            </article>
+            <article class="material-item">
+              <div class="spool swatch-titan-gray" aria-hidden="true"></div>
+              <h4>Titan Gray</h4>
+              <p>PLA Silk+</p>
+              <p class="material-meta"><span>Bambu Lab</span> <span>13108</span></p>
+            </article>
+          </div>
+        </div>
+
+        <aside class="material-caution">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 11v6M12 7.5v.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <p>3D-prints hebben zichtbare laaglijnen en zijn niet automatisch voedselveilig, waterdicht of geschikt voor hoge temperaturen of veiligheidskritische toepassingen. Vertel waarvoor je het wilt gebruiken, dan kijken we mee.</p>
+        </aside>
+      </div>
     </section>
 
     <section class="section process" id="aanleveren">
-      <div class="container">
-        <div class="section-heading">
-          <div><p class="section-kicker">Van bestand naar print</p><h2>Zo werkt het.</h2></div>
+      <div class="container process-layout">
+        <div class="process-intro">
+          <h2 class="display">Zo werkt het.</h2>
           <p>Een eerste aanvraag hoeft niet ingewikkeld te zijn. Met deze informatie kan ik beoordelen wat mogelijk is.</p>
         </div>
-        <div class="steps">
-          <article><span class="step-number">01</span><h3>Maak je bestand klaar</h3><p>Upload bij voorkeur een <strong>STL- of 3MF-bestand</strong> in het aanvraagformulier. Zorg dat het model een gesloten, printbaar 3D-model is en vermeld de gewenste afmetingen in millimeters. Een foto of schets kan extra uitleg geven, maar vervangt het 3D-bestand niet.</p></article>
-          <article><span class="step-number">02</span><h3>Vertel wat je nodig hebt</h3><p>Geef de kleur, het aantal, het beoogde gebruik en eventuele belangrijke maten of pasvorm door. Vermeld ook je gewenste termijn en hoe je het wilt ontvangen. Deel alleen ontwerpen waarvoor je toestemming hebt.</p></article>
-          <article><span class="step-number">03</span><h3>We stemmen af</h3><p>Ik bekijk de haalbaarheid en bespreek eventuele aanpassingen, prijs, levertijd en ophalen of verzenden. Er wordt pas geprint nadat we het eens zijn over de opdracht.</p></article>
-        </div>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-number" aria-hidden="true">1</span>
+            <h3>Maak je bestand klaar</h3>
+            <p>Upload bij voorkeur een <strong>STL- of 3MF-bestand</strong> in het aanvraagformulier. Zorg dat het model een gesloten, printbaar 3D-model is en vermeld de gewenste afmetingen in millimeters. Een foto of schets kan extra uitleg geven, maar vervangt het 3D-bestand niet.</p>
+          </li>
+          <li class="step">
+            <span class="step-number" aria-hidden="true">2</span>
+            <h3>Vertel wat je nodig hebt</h3>
+            <p>Geef de kleur, het aantal, het beoogde gebruik en eventuele belangrijke maten of pasvorm door. Vermeld ook je gewenste termijn en hoe je het wilt ontvangen. Deel alleen ontwerpen waarvoor je toestemming hebt.</p>
+          </li>
+          <li class="step">
+            <span class="step-number" aria-hidden="true">3</span>
+            <h3>We stemmen af</h3>
+            <p>Ik bekijk de haalbaarheid en bespreek eventuele aanpassingen, prijs, levertijd en ophalen of verzenden. Er wordt pas geprint nadat we het eens zijn over de opdracht.</p>
+          </li>
+        </ol>
       </div>
     </section>
 
-    <section class="section request" id="aanvragen">
+    <div class="layer-edge to-dark" aria-hidden="true"></div>
+
+    <section class="request" id="aanvragen">
+      <div class="request-rings" aria-hidden="true" data-speed="0.2"></div>
       <div class="container request-inner">
-        <div><p class="section-kicker">Jouw idee is welkom</p><h2>Zullen we er<br>iets van maken?</h2><p>Vertel kort wat je wilt laten printen. Je ontvangt eerst een reactie over de mogelijkheden; een aanvraag is nog geen bestelling.</p></div>
+        <div class="request-copy">
+          <h2 class="layered-type">Zullen we er iets van maken?</h2>
+          <p>Vertel kort wat je wilt laten printen. Je ontvangt eerst een reactie over de mogelijkheden; een aanvraag is nog geen bestelling.</p>
+        </div>
         <div class="request-card">
           <h3>Een print aanvragen</h3>
           <p>Vul het Google-formulier in en upload je ontwerp bij je aanvraag. Zo kan ik bekijken wat er mogelijk is.</p>
           <p class="privacy-notice"><strong>Goed om te weten:</strong> voor het uploaden van een bestand moet je inloggen met een Google-account.</p>
-          <a class="button button-light" href="https://forms.gle/XB2WodLHXNSU9XbE9">Open het aanvraagformulier <span aria-hidden="true">↗</span></a>
+          <a class="button button-signal button-block" href="https://forms.gle/XB2WodLHXNSU9XbE9">Open het aanvraagformulier</a>
           <p class="request-foot">Houd je 3D-bestand en de gewenste afmetingen bij de hand.</p>
         </div>
       </div>
@@ -185,7 +337,24 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner"><div><strong>De Printsmid</strong><p>Een idee, laag voor laag.</p></div><div><p>Meer over de gebruikte materialen en printer:</p><a href="https://eu.store.bambulab.com/products/p1s">Bambu Lab P1S</a> <span>·</span> <a href="https://eu.store.bambulab.com/products/petg-matte">PETG Matte</a> <span>·</span> <a href="https://eu.store.bambulab.com/products/petg-basic">PETG Basic</a> <span>·</span> <a href="https://eu.store.bambulab.com/products/pla-basic">PLA Basic</a></div></div>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <div><strong>De Printsmid</strong><p>Een idee, laag voor laag.</p></div>
+      </div>
+      <div class="footer-links">
+        <p>Meer over de gebruikte materialen en printer:</p>
+        <ul>
+          <li><a href="https://eu.store.bambulab.com/products/p1s">Bambu Lab P1S</a></li>
+          <li><a href="https://eu.store.bambulab.com/products/petg-matte">PETG Matte</a></li>
+          <li><a href="https://eu.store.bambulab.com/products/petg-basic">PETG Basic</a></li>
+          <li><a href="https://eu.store.bambulab.com/products/pla-basic">PLA Basic</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-privacy">
+      <p>We gebruiken <a href="https://clarity.microsoft.com/" target="_blank" rel="noopener noreferrer">Microsoft Clarity<span class="visually-hidden"> (opent in een nieuw venster)</span></a> om het gebruik van de website te analyseren en de gebruiksvriendelijkheid te verbeteren. We hebben het opslaan van cookies uitdrukkelijk uitgeschakeld. Clarity gebruikt dus geen trackingcookies en herkent terugkerende bezoekers niet tussen sessies.</p>
+    </div>
   </footer>
 </body>
 </html>
